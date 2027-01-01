@@ -1,0 +1,5 @@
+# UniFFI bindings of the `oxygenedit_android` library.
+
+[bindings.kotlin]
+package_name = "com.oxygenforge.oxygenedit.core"
+cdylib_name = "oxygenedit_android"
